@@ -1,0 +1,1 @@
+I'm glad to see that people are using these scripts – I'm curious what you're making, feel free to post any finished animations here!  Thanks -Amanda
